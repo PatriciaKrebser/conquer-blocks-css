@@ -1,0 +1,230 @@
+@use "../abstracts/variables" as vars;
+
+// MAIN GENERAL
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+  padding-block: 40px;
+}
+
+// HERO
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  h1 {
+    font-family: vars.$font-heading;
+    font-size: vars.$font-size-2xl;
+    line-height: 1.2;
+    color: vars.$color-text;
+  }
+
+  p {
+    color: vars.$color-text-secondary;
+    line-height: 1.7;
+  }
+
+  &__image {
+    width: 100%;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: vars.$radius-lg;
+      box-shadow: vars.$shadow-card;
+    }
+
+    figcaption {
+      margin-top: 8px;
+      color: vars.$color-text-secondary;
+      font-size: vars.$font-size-xs;
+    }
+  }
+}
+
+// SECCIONES GENERALES
+.about,
+.courses,
+.news {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  h2 {
+    font-family: vars.$font-heading;
+    font-size: vars.$font-size-xl;
+    color: vars.$color-text;
+  }
+
+  p {
+    color: vars.$color-text-secondary;
+    line-height: 1.7;
+  }
+
+  a {
+    color: vars.$color-primary;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color vars.$transition-fast;
+
+    &:hover {
+      color: vars.$color-primary-hover;
+    }
+  }
+}
+
+// CURSOS
+.courses {
+  &__grid {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+}
+
+.course-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 20px;
+  background-color: vars.$color-surface;
+  border: 1px solid vars.$color-border;
+  border-radius: vars.$radius-lg;
+  box-shadow: vars.$shadow-card;
+
+  h3 {
+    font-family: vars.$font-heading;
+    font-size: vars.$font-size-lg;
+    color: vars.$color-text;
+  }
+
+  figure {
+    width: 100%;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: vars.$radius-md;
+  }
+}
+
+// NOTICIAS
+.news {
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 35px;
+    height: 35px;
+    border-top: 2px solid vars.$color-primary;
+    border-right: 2px solid vars.$color-primary;
+    opacity: 0.65;
+  }
+
+  h2 {
+    position: relative;
+    width: fit-content;
+    padding-bottom: 12px;
+
+    &::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 45px;
+      height: 3px;
+      background-color: vars.$color-primary;
+      border-radius: vars.$radius-full;
+    }
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  &__link {
+    align-self: flex-start;
+  }
+}
+
+.news-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  background-color: vars.$color-surface;
+  border: 1px solid vars.$color-border;
+  border-left: 3px solid vars.$color-primary;
+  border-radius: vars.$radius-lg;
+  box-shadow: vars.$shadow-card;
+  transition:
+    transform vars.$transition-normal,
+    background-color vars.$transition-normal,
+    box-shadow vars.$transition-normal;
+
+  h3 {
+    font-family: vars.$font-heading;
+    font-size: vars.$font-size-base;
+    color: vars.$color-text;
+    line-height: 1.5;
+  }
+
+  a {
+    color: vars.$color-primary;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color vars.$transition-fast;
+
+    &::after {
+      content: " →";
+    }
+
+    &:hover {
+      color: vars.$color-primary-hover;
+    }
+  }
+
+  &:hover {
+    transform: translateY(-4px);
+    background-color: vars.$color-surface-hover;
+    box-shadow: vars.$shadow-orange;
+  }
+}
+
+.course-card {
+  transition:
+    transform vars.$transition-normal,
+    border-color vars.$transition-normal,
+    box-shadow vars.$transition-normal;
+
+  &:hover {
+    transform: translateY(-5px);
+    border-color: vars.$color-primary;
+    box-shadow: vars.$shadow-orange;
+  }
+
+  img {
+    transition: transform vars.$transition-normal;
+  }
+
+  &:hover img {
+    transform: scale(1.03);
+  }
+}

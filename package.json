@@ -1,0 +1,29 @@
+{
+  "name": "conquer-blocks-css",
+  "version": "1.0.0",
+  "description": "Sitio web multipágina de Conquer Blocks desarrollado con HTML, CSS, Sass y JavaScript.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "sass:watch": "sass --watch sass/main.scss:css/style.css",
+    "start": "concurrently \"npm run sass:watch\" \"npm run dev\""
+  },
+  "keywords": [
+    "html",
+    "css",
+    "sass",
+    "scss",
+    "javascript",
+    "vite",
+    "responsive-design"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "concurrently": "^10.0.7",
+    "sass": "^1.108.1",
+    "vite": "^8.3.7"
+  }
+}

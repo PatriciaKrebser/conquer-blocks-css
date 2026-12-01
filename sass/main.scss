@@ -1,0 +1,20 @@
+@use "./abstracts/variables";
+@use "./abstracts/mixins";
+
+@use "./base/reset";
+@use "./base/base";
+
+@use "./components/buttons";
+
+@use "./layout/header";
+@use "./layout/main";
+@use "./layout/footer";
+@use "./layout/container";
+
+@use "./pages/login";
+@use "./pages/quienes_somos";
+@use "./pages/cursos";
+@use "./pages/blog";
+@use "./pages/registro";
+@use "./pages/contacto";
+@use "./pages/avisoLegal";

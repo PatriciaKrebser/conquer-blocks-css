@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Contactate con Conquer Blocks. Encontrá nuestros datos de contacto y envianos tu consulta." />
+    <title>Conquer Blocks - Contacto</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container header__container">
+        <a href="index.html" class="header__logo">
+          <img src="./assets/images/logo.png" alt="Conquer Blocks" />
+        </a>
+
+        <nav class="header__nav">
+          <ul class="header__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="quienes_somos.html">Quiénes somos</a></li>
+            <li><a href="cursos.html">Cursos</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="registro.html">Registro</a></li>
+            <li>
+              <a href="contacto.html" class="active" aria-current="page"> Contacto </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="contact">
+      <div class="container contact__container">
+        <section class="contact__intro">
+          <span class="contact__eyebrow">Estamos para ayudarte</span>
+          <h1 class="contact__title">Contactanos</h1>
+          <p class="contact__description">¿Tenés alguna duda sobre nuestros cursos o necesitás más información? Escribinos y nos pondremos en contacto con vos.</p>
+        </section>
+
+        <section class="contact__details">
+          <h2 class="contact__section-title">Datos de contacto</h2>
+
+          <div class="contact__details-grid">
+            <article class="contact__detail">
+              <h3>Dirección</h3>
+              <p>Av. Pellegrini 2450, Rosario, Santa Fe, Argentina.</p>
+            </article>
+
+            <article class="contact__detail">
+              <h3>Teléfono</h3>
+              <p>+54 341 555-1234</p>
+            </article>
+
+            <article class="contact__detail">
+              <h3>Correo electrónico</h3>
+              <p>contacto@conquerblocks.com</p>
+            </article>
+
+            <article class="contact__detail">
+              <h3>Horario de atención</h3>
+              <p>Lunes a viernes de 9:00 a 18:00 hs.</p>
+            </article>
+
+            <article class="contact__detail contact__detail--wide">
+              <h3>Modalidad</h3>
+              <p>Clases 100 % online con acceso a la plataforma las 24 horas.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="contact__location">
+          <h2 class="contact__section-title">Dónde encontrarnos</h2>
+          <p class="contact__location-description">Nuestra dirección de referencia en Rosario.</p>
+
+          <div class="contact__map">
+            <iframe
+              src="https://www.google.com/maps?q=Av.%20Pellegrini%202450,%20Rosario,%20Santa%20Fe,%20Argentina&output=embed"
+              title="Ubicación de Conquer Blocks en Rosario"
+              loading="lazy"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </section>
+
+        <section class="contact__form-section" id="formulario-contacto">
+          <div class="contact__form-intro">
+            <h2 class="contact__section-title">Envianos tu consulta</h2>
+            <p>Completá el formulario y nuestro equipo se pondrá en contacto con vos.</p>
+          </div>
+
+          <form class="contact__form" action="" method="post">
+            <fieldset class="contact__fieldset">
+              <legend>Formulario de contacto</legend>
+
+              <div class="contact__field">
+                <label for="nombre">Nombre</label>
+                <input type="text" name="nombre" id="nombre" placeholder="Tu nombre" required />
+              </div>
+
+              <div class="contact__field">
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email" placeholder="tu@email.com" required />
+              </div>
+
+              <div class="contact__field">
+                <label for="asunto">Asunto</label>
+                <input type="text" name="asunto" id="asunto" placeholder="Motivo de tu consulta" required />
+              </div>
+
+              <div class="contact__field">
+                <label for="consulta">Consulta</label>
+                <textarea name="consulta" id="consulta" rows="5" placeholder="Escribí aquí tu consulta..." required></textarea>
+              </div>
+
+              <div class="contact__actions">
+                <button type="submit" class="contact__submit">Enviar consulta</button>
+
+                <button type="reset" class="contact__reset">Limpiar</button>
+              </div>
+            </fieldset>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__container">
+        <p class="footer__copyright">© Conquer Blocks 2026</p>
+        <a class="footer__link" href="avisoLegal.html">Aviso Legal</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

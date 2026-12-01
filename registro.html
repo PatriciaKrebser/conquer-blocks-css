@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Registrate en Conquer Blocks y comenzá tu formación en programación y desarrollo web." />
+    <title>Registro | Conquer Blocks</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container header__container">
+        <a href="index.html" class="header__logo">
+          <img src="./assets/images/logo.png" alt="Conquer Blocks" />
+        </a>
+
+        <nav class="header__nav">
+          <ul class="header__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="quienes_somos.html">Quiénes somos</a></li>
+            <li><a href="cursos.html">Cursos</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li>
+              <a href="registro.html" class="active" aria-current="page"> Registro </a>
+            </li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="register">
+      <div class="container register__container">
+        <!-- INTRODUCCIÓN -->
+        <section class="register__intro">
+          <span class="register__eyebrow">TU FUTURO EMPIEZA ACÁ</span>
+
+          <h1 class="register__title">Creá tu cuenta</h1>
+
+          <p>Completá el formulario y comenzá tu camino en el mundo de la programación y la tecnología. Estamos acá para acompañarte.</p>
+        </section>
+
+        <!-- FORMULARIO -->
+        <form class="register__form" name="formulario-inscripcion" action="" method="post" enctype="multipart/form-data">
+          <!-- DATOS PERSONALES -->
+          <fieldset class="register__fieldset">
+            <legend class="register__legend">Datos personales</legend>
+
+            <div class="register__field">
+              <label for="nombre">Nombre completo</label>
+              <input type="text" name="nombre" id="nombre" placeholder="Ingresá tu nombre completo" autocomplete="name" required />
+            </div>
+
+            <div class="register__field">
+              <label>Fecha de nacimiento</label>
+
+              <div class="register__birthdate">
+                <div>
+                  <label for="dia">Día</label>
+                  <input type="number" id="dia" name="dia" min="1" max="31" placeholder="DD" required />
+                </div>
+
+                <div>
+                  <label for="mes">Mes</label>
+                  <select id="mes" name="mes" required>
+                    <option value="">Mes</option>
+                    <option value="1">Enero</option>
+                    <option value="2">Febrero</option>
+                    <option value="3">Marzo</option>
+                    <option value="4">Abril</option>
+                    <option value="5">Mayo</option>
+                    <option value="6">Junio</option>
+                    <option value="7">Julio</option>
+                    <option value="8">Agosto</option>
+                    <option value="9">Septiembre</option>
+                    <option value="10">Octubre</option>
+                    <option value="11">Noviembre</option>
+                    <option value="12">Diciembre</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="anio">Año</label>
+                  <input type="number" id="anio" name="anio" min="1900" max="2026" placeholder="AAAA" required />
+                </div>
+              </div>
+            </div>
+
+            <div class="register__field">
+              <label for="email">Email</label>
+              <input type="email" name="email" id="email" placeholder="ejemplo@correo.com" autocomplete="email" required />
+            </div>
+
+            <div class="register__field">
+              <label for="direccion">Dirección</label>
+              <input type="text" name="direccion" id="direccion" placeholder="Ingresá tu dirección" autocomplete="street-address" required />
+            </div>
+          </fieldset>
+
+          <!-- FORMACIÓN -->
+          <fieldset class="register__fieldset">
+            <legend class="register__legend">Formación</legend>
+
+            <div class="register__field">
+              <label for="curso">Elegí tu curso</label>
+
+              <select id="curso" name="curso" required>
+                <option value="">Seleccioná una opción</option>
+                <option value="frontend">Desarrollo Frontend</option>
+                <option value="backend">Desarrollo Backend</option>
+              </select>
+            </div>
+          </fieldset>
+
+          <!-- INFORMACIÓN ADICIONAL -->
+          <fieldset class="register__fieldset">
+            <legend class="register__legend">Información adicional</legend>
+
+            <div class="register__field">
+              <label for="web">Página web (opcional)</label>
+              <input type="url" name="web" id="web" placeholder="https://tusitio.com" />
+            </div>
+
+            <div class="register__field">
+              <label for="foto">Foto de perfil (opcional)</label>
+              <input type="file" name="foto" id="foto" accept="image/*" />
+            </div>
+
+            <div class="register__field">
+              <label for="biografia">Contanos sobre vos</label>
+              <textarea name="biografia" id="biografia" rows="5" placeholder="Escribí una breve biografía, tus intereses y qué te gustaría aprender..."></textarea>
+            </div>
+          </fieldset>
+
+          <!-- ACCIONES -->
+          <div class="register__actions">
+            <button class="register__submit" type="submit">Enviar inscripción</button>
+
+            <button class="register__reset" type="reset">Limpiar formulario</button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer__container">
+        <p class="footer__copyright">© Conquer Blocks 2026</p>
+        <a class="footer__link" href="avisoLegal.html">Aviso Legal</a>
+      </div>
+    </footer>
+
+    <script>
+      const registerForm = document.querySelector(".register__form");
+
+      registerForm.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        alert("¡Inscripción enviada! Tu ficha será revisada y, una vez evaluada, nos pondremos en contacto con vos para continuar con el proceso.");
+      });
+    </script>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

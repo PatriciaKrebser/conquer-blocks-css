@@ -1,0 +1,347 @@
+@use "../abstracts/variables" as vars;
+
+// REGISTRO - MOBILE FIRST
+
+.register {
+  padding-block: 48px;
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    max-width: 850px;
+  }
+
+  // INTRODUCCIÓN
+
+  &__intro {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    text-align: center;
+
+    p {
+      color: vars.$color-text-secondary;
+      line-height: 1.7;
+    }
+  }
+
+  &__eyebrow {
+    color: vars.$color-primary;
+    font-size: vars.$font-size-xs;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+
+  &__title {
+    font-family: vars.$font-heading;
+    font-size: vars.$font-size-2xl;
+    color: vars.$color-text;
+  }
+
+  // FORMULARIO
+
+  &__form {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding: 24px;
+    background-color: vars.$color-surface;
+    border: 1px solid vars.$color-border;
+    border-radius: vars.$radius-lg;
+    box-shadow: vars.$shadow-card;
+  }
+
+  &__fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-width: 0;
+    padding: 0 0 28px;
+    border: none;
+    border-bottom: 1px solid vars.$color-border;
+  }
+
+  &__legend {
+    width: 100%;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid vars.$color-border;
+    color: vars.$color-primary;
+    font-family: vars.$font-heading;
+    font-size: vars.$font-size-lg;
+    font-weight: 600;
+  }
+
+  // CAMPOS
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    > label {
+      color: vars.$color-text;
+      font-size: vars.$font-size-sm;
+      font-weight: 600;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      min-width: 0;
+      padding: 13px 14px;
+      background-color: vars.$color-bg;
+      border: 1px solid vars.$color-border;
+      border-radius: vars.$radius-md;
+      color: vars.$color-text;
+      font-family: vars.$font-body;
+      font-size: vars.$font-size-sm;
+      outline: none;
+      transition:
+        border-color vars.$transition-fast,
+        box-shadow vars.$transition-fast;
+
+      &::placeholder {
+        color: vars.$color-text-secondary;
+        opacity: 0.7;
+      }
+
+      &:focus {
+        border-color: vars.$color-primary;
+        box-shadow: vars.$shadow-orange;
+      }
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 130px;
+      line-height: 1.6;
+    }
+
+    input[type="file"] {
+      padding: 10px;
+      cursor: pointer;
+    }
+
+    input[type="file"]::file-selector-button {
+      margin-right: 12px;
+      padding: 8px 12px;
+      background-color: vars.$color-surface-hover;
+      border: 1px solid vars.$color-border;
+      border-radius: vars.$radius-sm;
+      color: vars.$color-text;
+      cursor: pointer;
+      transition: background-color vars.$transition-fast;
+
+      &:hover {
+        background-color: vars.$color-primary;
+        color: vars.$color-bg;
+      }
+    }
+  }
+
+  // FECHA DE NACIMIENTO
+
+  &__birthdate {
+    display: grid;
+    grid-template-columns: 0.7fr 1.5fr 1fr;
+    gap: 10px;
+
+    > div {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 0;
+    }
+
+    label {
+      color: vars.$color-text-secondary;
+      font-size: vars.$font-size-xs;
+    }
+  }
+
+  // BOTONES
+
+  &__actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    button {
+      width: 100%;
+      padding: 14px 20px;
+      border-radius: vars.$radius-md;
+      font-family: vars.$font-body;
+      font-size: vars.$font-size-base;
+      font-weight: 600;
+      cursor: pointer;
+      transition:
+        background-color vars.$transition-fast,
+        color vars.$transition-fast,
+        transform vars.$transition-fast,
+        box-shadow vars.$transition-fast;
+    }
+  }
+
+  &__submit {
+    background-color: vars.$color-primary;
+    border: 1px solid vars.$color-primary;
+    color: vars.$color-bg;
+
+    &:hover {
+      background-color: vars.$color-primary-hover;
+      border-color: vars.$color-primary-hover;
+      transform: translateY(-2px);
+      box-shadow: vars.$shadow-orange;
+    }
+  }
+
+  &__reset {
+    background-color: transparent;
+    border: 1px solid vars.$color-border;
+    color: vars.$color-text-secondary;
+
+    &:hover {
+      background-color: vars.$color-surface-hover;
+      color: vars.$color-text;
+    }
+  }
+}
+
+// TABLET
+
+@media (min-width: vars.$bp-tablet) {
+  .register {
+    padding-block: 64px;
+
+    &__container {
+      gap: 40px;
+    }
+
+    &__title {
+      font-size: vars.$font-size-3xl;
+    }
+
+    &__form {
+      padding: 36px;
+      gap: 36px;
+    }
+
+    &__fieldset {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 24px;
+      row-gap: 22px;
+    }
+
+    &__legend {
+      grid-column: 1 / -1;
+    }
+
+    &__birthdate {
+      grid-template-columns: 0.7fr 1.5fr 1fr;
+    }
+
+    &__actions {
+      flex-direction: row;
+      justify-content: flex-end;
+
+      button {
+        width: auto;
+        min-width: 190px;
+      }
+    }
+  }
+}
+
+// DESKTOP
+
+@media (min-width: vars.$bp-desktop) {
+  .register {
+    padding-block: 80px;
+
+    &__container {
+      max-width: 900px;
+    }
+
+    &__form {
+      padding: 44px;
+    }
+
+    &__fieldset {
+      column-gap: 32px;
+      row-gap: 26px;
+    }
+
+    &__actions {
+      button {
+        min-width: 210px;
+      }
+    }
+  }
+}
+
+// ANIMACIONES
+
+@keyframes registerFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.register {
+  &__intro {
+    animation: registerFadeUp 0.7s ease both;
+  }
+
+  &__form {
+    animation: registerFadeUp 0.9s ease both;
+  }
+}
+
+// ACCESIBILIDAD
+
+@media (prefers-reduced-motion: reduce) {
+  .register *,
+  .register *::before,
+  .register *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+// Estados de los campos del formulario
+.register__form {
+  input:focus,
+  select:focus,
+  textarea:focus {
+    border-color: vars.$color-primary;
+    box-shadow: 0 0 0 3px rgba(242, 140, 40, 0.15);
+    outline: none;
+  }
+
+  input:valid:not(:placeholder-shown),
+  textarea:valid:not(:placeholder-shown) {
+    border-color: #22c55e;
+  }
+
+  input:invalid:not(:placeholder-shown),
+  textarea:invalid:not(:placeholder-shown) {
+    border-color: #ef4444;
+  }
+
+  input[type="email"]:invalid:not(:placeholder-shown) {
+    border-color: #ef4444;
+  }
+
+  select:valid {
+    border-color: #22c55e;
+  }
+}

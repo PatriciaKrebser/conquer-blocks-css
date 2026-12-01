@@ -1,0 +1,322 @@
+@use "../abstracts/variables" as vars;
+
+// QUIÉNES SOMOS - MOBILE FIRST
+
+.about {
+  padding-block: 48px;
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    gap: 64px;
+  }
+
+  // PRESENTACIÓN
+
+  &__intro {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  &__intro-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  &__eyebrow {
+    color: vars.$color-primary;
+    font-size: vars.$font-size-xs;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+
+  &__title {
+    font-family: vars.$font-heading;
+    font-size: vars.$font-size-2xl;
+    line-height: 1.2;
+    color: vars.$color-text;
+  }
+
+  p {
+    color: vars.$color-text-secondary;
+    line-height: 1.8;
+  }
+
+  &__intro-image,
+  &__image,
+  &__values-image {
+    width: 100%;
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: vars.$radius-lg;
+      box-shadow: vars.$shadow-card;
+    }
+
+    figcaption {
+      margin-top: 10px;
+      color: vars.$color-text-secondary;
+      font-size: vars.$font-size-xs;
+      text-align: center;
+    }
+  }
+
+  // MISIÓN Y VISIÓN
+
+  &__section {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 24px;
+    background-color: vars.$color-surface;
+    border: 1px solid vars.$color-border;
+    border-radius: vars.$radius-lg;
+    box-shadow: vars.$shadow-card;
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    h2 {
+      font-family: vars.$font-heading;
+      font-size: vars.$font-size-xl;
+      color: vars.$color-text;
+    }
+  }
+
+  &__image {
+    img {
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+    }
+  }
+
+  // VALORES
+
+  &__values {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    padding: 24px;
+    background-color: vars.$color-surface;
+    border: 1px solid vars.$color-border;
+    border-left: 3px solid vars.$color-primary;
+    border-radius: vars.$radius-lg;
+    box-shadow: vars.$shadow-card;
+  }
+
+  &__values-content {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+
+    h2 {
+      font-family: vars.$font-heading;
+      font-size: vars.$font-size-xl;
+      color: vars.$color-text;
+    }
+  }
+
+  &__values-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    margin: 8px 0 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+      position: relative;
+      padding-left: 24px;
+      color: vars.$color-text;
+      font-size: vars.$font-size-sm;
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: 7px;
+        left: 0;
+        width: 8px;
+        height: 8px;
+        background-color: vars.$color-primary;
+        border-radius: vars.$radius-full;
+      }
+    }
+  }
+}
+
+// TABLET
+
+@media (min-width: vars.$bp-tablet) {
+  .about {
+    padding-block: 64px;
+
+    &__container {
+      gap: 80px;
+    }
+
+    &__intro {
+      gap: 36px;
+    }
+
+    &__title {
+      font-size: vars.$font-size-3xl;
+    }
+
+    &__section {
+      flex-direction: row;
+      align-items: center;
+      gap: 32px;
+      padding: 32px;
+    }
+
+    &__image {
+      flex: 1;
+    }
+
+    &__content {
+      flex: 1;
+    }
+
+    &__vision {
+      flex-direction: row-reverse;
+    }
+
+    &__values {
+      flex-direction: row;
+      align-items: center;
+      padding: 36px;
+    }
+
+    &__values-content,
+    &__values-image {
+      flex: 1;
+    }
+  }
+}
+
+// DESKTOP
+
+@media (min-width: vars.$bp-desktop) {
+  .about {
+    padding-block: 80px;
+
+    &__container {
+      gap: 100px;
+    }
+
+    &__intro {
+      flex-direction: row;
+      align-items: center;
+      gap: 64px;
+    }
+
+    &__intro-content,
+    &__intro-image {
+      flex: 1;
+    }
+
+    &__section {
+      gap: 64px;
+      padding: 48px;
+    }
+
+    &__values {
+      gap: 64px;
+      padding: 48px;
+    }
+  }
+}
+
+// ANIMACIONES
+
+@keyframes aboutFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes aboutFadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.about {
+  &__intro-content {
+    animation: aboutFadeUp 0.7s ease both;
+  }
+
+  &__intro-image {
+    animation: aboutFadeIn 0.9s ease both;
+  }
+
+  &__section,
+  &__values {
+    transition:
+      transform vars.$transition-normal,
+      border-color vars.$transition-normal,
+      box-shadow vars.$transition-normal;
+
+    &:hover {
+      transform: translateY(-5px);
+      border-color: vars.$color-primary;
+      box-shadow: vars.$shadow-orange;
+    }
+  }
+
+  &__image,
+  &__values-image,
+  &__intro-image {
+    overflow: hidden;
+    border-radius: vars.$radius-lg;
+
+    img {
+      transition: transform 0.5s ease;
+    }
+
+    &:hover img {
+      transform: scale(1.04);
+    }
+  }
+
+  &__values-list li {
+    transition:
+      color vars.$transition-fast,
+      transform vars.$transition-fast;
+
+    &:hover {
+      color: vars.$color-primary;
+      transform: translateX(6px);
+    }
+  }
+}
+
+// PREFERENCIAS DE MOVIMIENTO
+
+@media (prefers-reduced-motion: reduce) {
+  .about *,
+  .about *::before,
+  .about *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

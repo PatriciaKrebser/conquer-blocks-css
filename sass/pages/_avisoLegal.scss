@@ -1,0 +1,174 @@
+@use "../abstracts/variables" as vars;
+
+// AVISO LEGAL
+
+.legal {
+  padding-block: 48px 64px;
+
+  &__container {
+    max-width: 900px;
+  }
+
+  // INTRODUCCIÓN
+
+  &__intro {
+    margin-bottom: 40px;
+    text-align: center;
+  }
+
+  &__eyebrow {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: vars.$color-primary;
+    font-size: vars.$font-size-sm;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+
+  &__title {
+    margin-bottom: 16px;
+    color: vars.$color-text;
+    font-family: vars.$font-heading;
+    font-size: vars.$font-size-3xl;
+  }
+
+  &__description {
+    max-width: 650px;
+    margin-inline: auto;
+    color: vars.$color-text-secondary;
+    line-height: 1.7;
+  }
+
+  // CONTENIDO LEGAL
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  &__section {
+    padding: 24px;
+    background-color: vars.$color-surface;
+    border: 1px solid vars.$color-border;
+    border-radius: vars.$radius-md;
+    transition:
+      transform vars.$transition-fast,
+      border-color vars.$transition-fast;
+
+    h2 {
+      margin-bottom: 12px;
+      color: vars.$color-primary;
+      font-family: vars.$font-heading;
+      font-size: vars.$font-size-lg;
+    }
+
+    p {
+      color: vars.$color-text-secondary;
+      font-size: vars.$font-size-base;
+      line-height: 1.8;
+    }
+
+    a {
+      color: vars.$color-primary;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: color vars.$transition-fast;
+
+      &:hover {
+        color: vars.$color-primary-hover;
+      }
+    }
+
+    &:hover {
+      transform: translateY(-3px);
+      border-color: vars.$color-primary;
+    }
+  }
+
+  // TABLET
+
+  @media (min-width: vars.$bp-tablet) {
+    padding-block: 64px 80px;
+
+    &__intro {
+      margin-bottom: 48px;
+    }
+
+    &__section {
+      padding: 30px 34px;
+    }
+  }
+
+  // DESKTOP
+
+  @media (min-width: vars.$bp-desktop) {
+    padding-block: 80px 100px;
+
+    &__intro {
+      margin-bottom: 56px;
+    }
+
+    &__content {
+      gap: 22px;
+    }
+
+    &__section {
+      padding: 34px 40px;
+    }
+  }
+}
+
+// ANIMACIONES
+
+@keyframes legalFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.legal__intro {
+  animation: legalFadeUp 0.7s ease both;
+}
+
+.legal__section {
+  animation: legalFadeUp 0.7s ease both;
+}
+
+.legal__section:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.legal__section:nth-child(3) {
+  animation-delay: 0.2s;
+}
+
+.legal__section:nth-child(4) {
+  animation-delay: 0.3s;
+}
+
+.legal__section:nth-child(5) {
+  animation-delay: 0.4s;
+}
+
+.legal__section:nth-child(6) {
+  animation-delay: 0.5s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .legal__intro,
+  .legal__section {
+    animation: none;
+  }
+
+  .legal__section {
+    transition: none;
+  }
+}

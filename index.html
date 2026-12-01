@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Proyecto web" />
+    <title>Conquer Blocks - Home</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container header__container">
+        <a href="index.html" class="header__logo">
+          <img src="./assets/images/logo.png" alt="Conquer Blocks" />
+        </a>
+
+        <nav class="header__nav">
+          <ul class="header__list">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="quienes_somos.html">Quiénes somos</a></li>
+            <li><a href="cursos.html">Cursos</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="registro.html">Registro</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="main">
+      <!-- HERO -->
+      <section class="hero container">
+        <div class="hero__content">
+          <h1>Bienvenido a Conquer Blocks</h1>
+
+          <p>Descubrí cursos de programación, desarrollo web y tecnología diseñados para aprender de forma práctica y avanzar en tu carrera profesional.</p>
+        </div>
+
+        <figure class="hero__image">
+          <img src="./assets/images/home/programando.png" alt="Persona programando en una computadora" />
+        </figure>
+      </section>
+
+      <!-- QUIÉNES SOMOS -->
+      <section class="about container">
+        <h2>¿Quiénes somos?</h2>
+
+        <p>
+          Creemos que la mejor manera de aprender es creando proyectos reales. Nuestro objetivo es ofrecer una formación actualizada, accesible y enfocada en las habilidades que demanda la industria
+          tecnológica.
+        </p>
+
+        <a href="quienes_somos.html">Conocer más</a>
+      </section>
+
+      <!-- CURSOS DESTACADOS -->
+      <section class="courses container">
+        <h2>Cursos destacados</h2>
+
+        <div class="courses__grid">
+          <article class="course-card">
+            <h3>Curso de Frontend</h3>
+
+            <figure>
+              <img src="./assets/images/home/frontend.png" alt="Tecnologías HTML, CSS y JavaScript para desarrollo frontend" />
+            </figure>
+
+            <p>
+              Aprendé a crear sitios web modernos desde cero usando HTML, CSS y JavaScript. Este curso te permitirá desarrollar interfaces atractivas, responsivas y preparadas para proyectos reales.
+            </p>
+
+            <a href="cursos.html#frontend">Ir al curso de Frontend</a>
+          </article>
+
+          <article class="course-card">
+            <h3>Curso de Backend</h3>
+
+            <figure>
+              <img src="./assets/images/home/backend.png" alt="Ilustración de un iceberg representando el desarrollo backend" />
+            </figure>
+
+            <p>
+              Aprendé a desarrollar la lógica de las aplicaciones web utilizando tecnologías backend, bases de datos y APIs. Este curso te permitirá crear aplicaciones seguras, eficientes y preparadas
+              para proyectos profesionales.
+            </p>
+
+            <a href="cursos.html#backend">Ir al curso de Backend</a>
+          </article>
+        </div>
+
+        <a class="courses__link" href="cursos.html"> Ver todos los cursos </a>
+      </section>
+
+      <!-- ÚLTIMAS NOTICIAS -->
+      <section class="news container">
+        <h2>Últimas noticias</h2>
+
+        <div class="news__list">
+          <article class="news-card">
+            <h3>Nuevas tendencias en desarrollo Frontend 2026</h3>
+            <a href="blog.html">Leer más</a>
+          </article>
+
+          <article class="news-card">
+            <h3>Prepara tu entorno de desarrollo</h3>
+            <a href="blog.html">Leer más</a>
+          </article>
+        </div>
+
+        <a class="news__link" href="blog.html"> Ver todas las noticias </a>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__container">
+        <p class="footer__copyright">© Conquer Blocks 2026</p>
+
+        <a class="footer__link" href="avisoLegal.html"> Aviso Legal </a>
+      </div>
+    </footer>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

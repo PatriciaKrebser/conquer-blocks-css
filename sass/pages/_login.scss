@@ -1,0 +1,207 @@
+@use "../abstracts/variables" as vars;
+
+// LOGIN - MOBILE FIRST
+
+.login {
+  padding-block: 48px;
+
+  &__container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 28px;
+    max-width: 520px;
+  }
+
+  &__title {
+    font-family: vars.$font-heading;
+    font-size: vars.$font-size-2xl;
+    color: vars.$color-text;
+    text-align: center;
+  }
+
+  &__form {
+    width: 100%;
+    padding: 24px;
+    background-color: vars.$color-surface;
+    border: 1px solid vars.$color-border;
+    border-radius: vars.$radius-lg;
+    box-shadow: vars.$shadow-card;
+  }
+
+  &__fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    min-width: 0;
+    border: none;
+  }
+
+  &__legend {
+    width: 100%;
+    margin-bottom: 8px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid vars.$color-border;
+    font-family: vars.$font-heading;
+    font-size: vars.$font-size-lg;
+    font-weight: 600;
+    color: vars.$color-primary;
+  }
+
+  &__field {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    label {
+      color: vars.$color-text;
+      font-size: vars.$font-size-sm;
+      font-weight: 600;
+    }
+
+    input {
+      width: 100%;
+      padding: 14px 16px;
+      background-color: vars.$color-bg;
+      border: 1px solid vars.$color-border;
+      border-radius: vars.$radius-md;
+      color: vars.$color-text;
+      font-family: vars.$font-body;
+      font-size: vars.$font-size-base;
+      outline: none;
+      transition:
+        border-color vars.$transition-fast,
+        box-shadow vars.$transition-fast;
+
+      &::placeholder {
+        color: vars.$color-text-secondary;
+        opacity: 0.7;
+      }
+
+      &:focus {
+        border-color: vars.$color-primary;
+        box-shadow: vars.$shadow-orange;
+      }
+
+      // VALIDACIÓN VISUAL
+
+      &:invalid:not(:placeholder-shown) {
+        border-color: #ef4444;
+      }
+
+      &:invalid:not(:placeholder-shown):focus {
+        box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15);
+      }
+
+      &:valid:not(:placeholder-shown) {
+        border-color: #22c55e;
+      }
+    }
+  }
+
+  &__actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 8px;
+
+    button {
+      width: 100%;
+      padding: 14px 20px;
+      border-radius: vars.$radius-md;
+      font-family: vars.$font-body;
+      font-size: vars.$font-size-base;
+      font-weight: 600;
+      cursor: pointer;
+      transition:
+        background-color vars.$transition-fast,
+        color vars.$transition-fast,
+        transform vars.$transition-fast;
+    }
+  }
+
+  &__submit {
+    background-color: vars.$color-primary;
+    border: 1px solid vars.$color-primary;
+    color: vars.$color-bg;
+
+    &:hover {
+      background-color: vars.$color-primary-hover;
+      border-color: vars.$color-primary-hover;
+      transform: translateY(-2px);
+    }
+  }
+
+  &__reset {
+    background-color: transparent;
+    border: 1px solid vars.$color-border;
+    color: vars.$color-text-secondary;
+
+    &:hover {
+      background-color: vars.$color-surface-hover;
+      color: vars.$color-text;
+    }
+  }
+
+  // ENLACE DE REGISTRO
+
+  &__register {
+    color: vars.$color-text-secondary;
+    font-size: vars.$font-size-sm;
+    text-align: center;
+
+    a {
+      color: vars.$color-primary;
+      font-weight: 600;
+      text-decoration: none;
+      transition: color vars.$transition-fast;
+
+      &:hover {
+        color: vars.$color-primary-hover;
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+// TABLET
+
+@media (min-width: vars.$bp-tablet) {
+  .login {
+    padding-block: 64px;
+
+    &__container {
+      gap: 32px;
+    }
+
+    &__title {
+      font-size: vars.$font-size-3xl;
+    }
+
+    &__form {
+      padding: 36px;
+    }
+
+    &__actions {
+      flex-direction: row;
+      justify-content: flex-end;
+
+      button {
+        width: auto;
+        min-width: 150px;
+      }
+    }
+  }
+}
+
+// DESKTOP
+
+@media (min-width: vars.$bp-desktop) {
+  .login {
+    padding-block: 80px;
+
+    &__form {
+      padding: 40px;
+    }
+  }
+}

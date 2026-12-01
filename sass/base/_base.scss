@@ -1,0 +1,18 @@
+@use "../abstracts/variables" as vars;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: vars.$color-bg;
+  color: vars.$color-text;
+  font-family: vars.$font-body;
+  font-size: vars.$font-size-base;
+}
+body > main {
+  flex: 1;
+}

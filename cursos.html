@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Conocé los cursos de Frontend y Backend de Conquer Blocks. Aprendé programación y desarrollo web con formación práctica." />
+    <title>Cursos | Conquer Blocks</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <div class="container header__container">
+        <a href="index.html" class="header__logo">
+          <img src="./assets/images/logo.png" alt="Conquer Blocks" />
+        </a>
+
+        <nav class="header__nav">
+          <ul class="header__list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="quienes_somos.html">Quiénes somos</a></li>
+            <li>
+              <a href="cursos.html" class="active" aria-current="page"> Cursos </a>
+            </li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="registro.html">Registro</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="courses-page">
+      <div class="container courses-page__container">
+        <!-- INTRODUCCIÓN -->
+        <section class="courses-page__intro">
+          <span class="courses-page__eyebrow">FORMACIÓN PARA TU FUTURO</span>
+
+          <h1 class="courses-page__title">Nuestros cursos</h1>
+
+          <p>
+            En Conquer Blocks ofrecemos programas de formación diseñados para acompañarte desde tus primeros pasos en programación hasta el desarrollo de aplicaciones completas. Nuestros cursos
+            combinan teoría, práctica y proyectos reales para prepararte para el mercado laboral.
+          </p>
+        </section>
+
+        <!-- FRONTEND -->
+        <section class="courses-page__course" id="frontend">
+          <div class="courses-page__course-header">
+            <figure class="courses-page__image">
+              <img src="./assets/images/home/frontend.png" alt="Tecnologías HTML, CSS y JavaScript para desarrollo frontend" loading="lazy" />
+            </figure>
+
+            <div class="courses-page__course-info">
+              <span class="courses-page__eyebrow">DESARROLLO WEB</span>
+              <h2>Curso de Frontend</h2>
+
+              <p>
+                El curso de Frontend está pensado para quienes desean iniciarse en el desarrollo web creando la parte visual de un sitio o aplicación. Aprenderás a construir interfaces modernas,
+                intuitivas y adaptables a distintos dispositivos utilizando las tecnologías más importantes del desarrollo web.
+              </p>
+            </div>
+          </div>
+
+          <div class="courses-page__program">
+            <h3>Programa de formación</h3>
+
+            <div class="courses-page__topics">
+              <article class="courses-page__topic">
+                <h4>HTML5</h4>
+                <p>
+                  Aprenderás a estructurar correctamente una página web utilizando etiquetas semánticas, organizando el contenido de manera clara y mejorando la accesibilidad y el posicionamiento.
+                </p>
+              </article>
+
+              <article class="courses-page__topic">
+                <h4>CSS</h4>
+                <p>Descubrirás cómo diseñar sitios atractivos mediante colores, tipografías, márgenes, animaciones y diseños responsivos para computadoras, tablets y teléfonos móviles.</p>
+              </article>
+
+              <article class="courses-page__topic">
+                <h4>JavaScript</h4>
+                <p>Incorporarás interactividad a tus páginas web mediante programación, aprendiendo a responder a las acciones del usuario y crear aplicaciones dinámicas.</p>
+              </article>
+            </div>
+          </div>
+
+          <a class="courses-page__button" href="registro.html"> Inscribirme en Frontend </a>
+        </section>
+
+        <!-- BACKEND -->
+        <section class="courses-page__course" id="backend">
+          <div class="courses-page__course-header">
+            <figure class="courses-page__image">
+              <img src="./assets/images/home/backend.png" alt="Ilustración de un iceberg representando el desarrollo backend" loading="lazy" />
+            </figure>
+
+            <div class="courses-page__course-info">
+              <span class="courses-page__eyebrow">PROGRAMACIÓN Y SERVIDORES</span>
+              <h2>Curso de Backend</h2>
+
+              <p>
+                El curso de Backend está orientado al desarrollo de la lógica que permite el funcionamiento de una aplicación web. Aprenderás cómo procesar información, trabajar con bases de datos y
+                conectar el servidor con el frontend para crear aplicaciones completas.
+              </p>
+            </div>
+          </div>
+
+          <div class="courses-page__program">
+            <h3>Programa de formación</h3>
+
+            <div class="courses-page__topics">
+              <article class="courses-page__topic">
+                <h4>Python</h4>
+                <p>
+                  Aprenderás los fundamentos de la programación utilizando uno de los lenguajes más utilizados en el desarrollo backend, creando aplicaciones claras, organizadas y fáciles de mantener.
+                </p>
+              </article>
+
+              <article class="courses-page__topic">
+                <h4>SQL - Base de datos</h4>
+                <p>Conocerás cómo almacenar, organizar y consultar información utilizando bases de datos, comprendiendo cómo se gestionan los datos de una aplicación.</p>
+              </article>
+
+              <article class="courses-page__topic">
+                <h4>APIs</h4>
+                <p>Descubrirás cómo comunicar diferentes aplicaciones mediante APIs, permitiendo el intercambio de información entre el servidor y el cliente.</p>
+              </article>
+            </div>
+          </div>
+
+          <a class="courses-page__button" href="registro.html"> Inscribirme en Backend </a>
+        </section>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container footer__container">
+        <p class="footer__copyright">© Conquer Blocks 2026</p>
+        <a class="footer__link" href="avisoLegal.html">Aviso Legal</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>
